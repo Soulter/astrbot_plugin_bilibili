@@ -5,12 +5,12 @@ from unittest.mock import AsyncMock, Mock, create_autospec, patch
 
 from astrbot.api.message_components import Image, Plain
 
-from .. import bili_client, main
-from ..core.constant import LOGO_PATH
-from ..core.data_manager import DataManager
-from ..core.models import RenderPayload, SubscriptionRecord
-from ..services.listener import DynamicListener
-from ..services.renderer import Renderer
+from astrbot_plugin_bilibili import bili_client, main
+from astrbot_plugin_bilibili.core.constant import LOGO_PATH
+from astrbot_plugin_bilibili.core.data_manager import DataManager
+from astrbot_plugin_bilibili.core.models import RenderPayload, SubscriptionRecord
+from astrbot_plugin_bilibili.services.listener import DynamicListener
+from astrbot_plugin_bilibili.services.renderer import Renderer
 
 
 class LiveQueryTests(IsolatedAsyncioTestCase):
