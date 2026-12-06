@@ -1117,7 +1117,7 @@ class DynamicListener:
                 ][0].get("text")
                 == "互动抽奖"
             )
-        except (KeyError, TypeError):
+        except (KeyError, TypeError, IndexError):
             is_forward_lottery = False
 
         if "forward_lottery" in filter_types and is_forward_lottery:
